@@ -1,0 +1,11 @@
+# Lean production backend dependencies (for Render / Railway / cloud deployment)
+fastapi
+uvicorn[standard]
+python-multipart
+python-dotenv
+psycopg[binary]
+numpy
+pillow
+requests
+tensorflow-cpu
+keras
