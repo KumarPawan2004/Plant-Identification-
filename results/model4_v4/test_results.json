@@ -1,0 +1,12 @@
+{
+    "model_name": "Model 4 V4 - Enhanced CNN",
+    "model_file": "best_cnn_optimized_v4.keras",
+    "completed_epochs": 51,
+    "test_accuracy": 0.7804478406906128,
+    "test_accuracy_percent": 78.04478406906128,
+    "test_loss": 0.8082079291343689,
+    "total_test_images": 1831,
+    "total_classes": 90,
+    "image_size": 160,
+    "total_parameters": 1264826
+}

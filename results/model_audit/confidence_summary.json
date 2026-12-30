@@ -1,0 +1,21 @@
+{
+  "validation_calibration": {
+    "n_samples": 892,
+    "accuracy": 0.902466,
+    "mean_max_softmax": 0.850303,
+    "ece_10_bins": 0.052163,
+    "mce_10_bins": 0.143963,
+    "multiclass_brier_score": 0.144522,
+    "nll_log_loss": 0.335183
+  },
+  "test_calibration": {
+    "n_samples": 892,
+    "accuracy": 0.89574,
+    "mean_max_softmax": 0.839985,
+    "ece_10_bins": 0.055754,
+    "mce_10_bins": 0.277042,
+    "multiclass_brier_score": 0.160357,
+    "nll_log_loss": 0.345208
+  },
+  "note": "Threshold analysis for provisional policy design must be chosen on validation split only, not tuned on test split."
+}

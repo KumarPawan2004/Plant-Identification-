@@ -1,0 +1,151 @@
+// Verified dataset and model training figures recorded in project results.
+// Evaluation artifacts not generated (per-class CSV, epoch histories, confusion matrix,
+// classification report, and full test-set evaluation) are explicitly marked unavailable.
+
+export const ACTIVE_MODEL_INFO = {
+  id: 'model-4-v4',
+  name: 'Model 4 V4 — Enhanced CNN',
+  shortName: 'Enhanced CNN V4',
+  version: 'model_4_v4_enhanced_cnn',
+  totalClasses: 90,
+  totalParams: 1264826,
+  epochs: 51,
+  validationAccuracy: 78.48,
+  testAccuracy: 78.04,
+  testLoss: 0.8082,
+  macroPrecision: 78.35,
+  macroRecall: 79.78,
+  macroF1: 77.47,
+  weightedF1: 77.9,
+  top3TestAccuracy: 93.61,
+  highConfidenceTestAccuracy: 94.84,
+  highConfidenceTestCoverage: 58.22,
+  highConfidenceThreshold: 0.85,
+  lowConfidenceThreshold: 0.6,
+  inputShape: '160 × 160 × 3 RGB (pad-resized, 0–255 input)',
+  framework: 'TensorFlow / Keras Sequential API',
+  trainingEnvironment: 'Ubuntu WSL2 · NVIDIA RTX 3050',
+  scopeNote:
+    'Covers 90 plant classes with confidence-based prediction tiers (≥ 85% high, 60–84.99% medium, < 60% low).',
+}
+
+export const DATASET_STATS = {
+  totalImages: 5945,
+  totalClasses: 90,
+  v1TotalClasses: 40,
+  datasetSizeMB: 252.39,
+  validImages: 5945,
+  corruptedImages: 0,
+  validPercentage: 100,
+  imageFormat: 'JPEG',
+  colorMode: 'RGB',
+  landscapeImages: 5595,
+  portraitImages: 350,
+  minPerClass: 115,
+  maxPerClass: 187,
+  avgPerClass: 148.62,
+  imbalanceRatio: 1.63,
+  splits: [
+    { name: 'Training', count: 4161, percentage: 70.0, color: '#166534' },
+    { name: 'Validation', count: 892, percentage: 15.0, color: '#16A34A' },
+    { name: 'Testing', count: 892, percentage: 15.0, color: '#86EFAC' },
+  ],
+  orientation: [
+    { name: 'Landscape', count: 5595, percentage: 94.11, color: '#166534' },
+    { name: 'Portrait', count: 350, percentage: 5.89, color: '#4ADE80' },
+  ],
+}
+
+// V1 figures from results/model_comparison.csv + V2/V4 recorded metrics
+export const MODEL_COMPARISON = [
+  {
+    id: 'model-1',
+    name: 'Baseline CNN (V1 · 40 classes)',
+    shortName: 'Baseline',
+    validationAccuracy: 76.1211,
+    validationLoss: 0.8174,
+    selected: false,
+    notes: 'Standard convolutional baseline trained on 128×128 RGB inputs (V1 dataset).',
+  },
+  {
+    id: 'model-2',
+    name: 'CNN + Data Augmentation (V1 · 40 classes)',
+    shortName: 'Augmentation',
+    validationAccuracy: 60.7623,
+    validationLoss: 1.3155,
+    selected: false,
+    notes: 'Added spatial augmentation; underfit within the training budget (V1 dataset).',
+  },
+  {
+    id: 'model-3',
+    name: 'CNN + Batch Normalization (V1 · 40 classes)',
+    shortName: 'Batch Norm',
+    validationAccuracy: 79.3722,
+    validationLoss: 0.6631,
+    selected: false,
+    notes: 'Stabilized feature distributions and improved convergence over baseline (V1 dataset).',
+  },
+  {
+    id: 'model-4',
+    name: 'Optimized CNN (V1 · 40 classes)',
+    shortName: 'Optimized V1',
+    validationAccuracy: 90.2466,
+    validationLoss: 0.3549,
+    selected: false,
+    epochs: 50,
+    framework: 'TensorFlow / Keras Sequential API',
+    classes: 40,
+    inputSize: '128 × 128 RGB (pad-resized)',
+    notes: 'Previous V1 production model (preserved as backup for rollback).',
+  },
+  {
+    id: 'model-4-v2',
+    name: 'Optimized CNN V2 (54 classes)',
+    shortName: 'Optimized V2',
+    validationAccuracy: 93.67,
+    validationLoss: 0.2211,
+    testAccuracy: 93.95,
+    testLoss: 0.2211,
+    selected: false,
+    framework: 'TensorFlow 2.22 / Keras Sequential API',
+    classes: 54,
+    inputSize: '128 × 128 × 3 RGB (pad-resized)',
+    notes: 'Previous V2 model covering 54 classes (preserved as backup for rollback).',
+  },
+  {
+    id: 'model-4-v4',
+    name: 'Enhanced CNN V4 (90 classes)',
+    shortName: 'Enhanced V4',
+    validationAccuracy: 78.48,
+    validationLoss: 0.8082,
+    testAccuracy: 78.04,
+    testLoss: 0.8082,
+    top3TestAccuracy: 93.61,
+    highConfidenceTestAccuracy: 94.84,
+    highConfidenceTestCoverage: 58.22,
+    epochs: 51,
+    selected: true,
+    framework: 'TensorFlow / Keras Sequential API',
+    classes: 90,
+    inputSize: '160 × 160 × 3 RGB (pad-resized)',
+    notes:
+      'Active production model (1,264,826 params, 90 classes, 93.61% top-3 accuracy, 94.84% high-confidence test accuracy at 58.22% coverage).',
+  },
+]
+
+export const SAMPLE_EXPERIMENT = {
+  correct: 11,
+  total: 12,
+  note:
+    'Sample prediction experiment correctly classified 11 of 12 held-out test images. This is an exploratory sample check, not full test-set accuracy.',
+}
+
+export const ARTIFACT_AVAILABILITY = {
+  modelComparison: true,
+  perClassDistribution: false,
+  imageDimensionsDistribution: false,
+  trainingCurves: false,
+  confusionMatrix: false,
+  classificationReport: false,
+  fullTestMetrics: false,
+}

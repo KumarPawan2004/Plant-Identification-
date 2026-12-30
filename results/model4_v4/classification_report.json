@@ -1,0 +1,555 @@
+{
+    "Aloevera": {
+        "precision": 0.875,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.7567567567567568,
+        "support": 42.0
+    },
+    "Amla": {
+        "precision": 0.95,
+        "recall": 0.7037037037037037,
+        "f1-score": 0.8085106382978723,
+        "support": 27.0
+    },
+    "Amruta_Balli": {
+        "precision": 0.6,
+        "recall": 0.6176470588235294,
+        "f1-score": 0.6086956521739131,
+        "support": 34.0
+    },
+    "Arali": {
+        "precision": 0.8205128205128205,
+        "recall": 0.9411764705882353,
+        "f1-score": 0.8767123287671232,
+        "support": 34.0
+    },
+    "Ashoka": {
+        "precision": 0.8205128205128205,
+        "recall": 1.0,
+        "f1-score": 0.9014084507042254,
+        "support": 32.0
+    },
+    "Ashwagandha": {
+        "precision": 0.7307692307692307,
+        "recall": 1.0,
+        "f1-score": 0.8444444444444444,
+        "support": 19.0
+    },
+    "Astma_weed": {
+        "precision": 0.631578947368421,
+        "recall": 0.9230769230769231,
+        "f1-score": 0.75,
+        "support": 13.0
+    },
+    "Avacado": {
+        "precision": 0.8181818181818182,
+        "recall": 0.9,
+        "f1-score": 0.8571428571428571,
+        "support": 20.0
+    },
+    "Badipala": {
+        "precision": 0.5,
+        "recall": 0.8181818181818182,
+        "f1-score": 0.6206896551724138,
+        "support": 11.0
+    },
+    "Balloon_Vine": {
+        "precision": 0.5,
+        "recall": 0.5555555555555556,
+        "f1-score": 0.5263157894736842,
+        "support": 9.0
+    },
+    "Bamboo": {
+        "precision": 0.8666666666666667,
+        "recall": 0.7878787878787878,
+        "f1-score": 0.8253968253968254,
+        "support": 33.0
+    },
+    "Basale": {
+        "precision": 0.9,
+        "recall": 0.9,
+        "f1-score": 0.9,
+        "support": 20.0
+    },
+    "Beans": {
+        "precision": 0.48,
+        "recall": 0.8571428571428571,
+        "f1-score": 0.6153846153846154,
+        "support": 14.0
+    },
+    "Betel": {
+        "precision": 0.7142857142857143,
+        "recall": 0.8974358974358975,
+        "f1-score": 0.7954545454545454,
+        "support": 39.0
+    },
+    "Betel_Nut": {
+        "precision": 0.8636363636363636,
+        "recall": 0.95,
+        "f1-score": 0.9047619047619048,
+        "support": 20.0
+    },
+    "Brahmi": {
+        "precision": 0.8571428571428571,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.75,
+        "support": 36.0
+    },
+    "Bringaraja": {
+        "precision": 0.8,
+        "recall": 0.7272727272727273,
+        "f1-score": 0.7619047619047619,
+        "support": 11.0
+    },
+    "Caricature": {
+        "precision": 0.8,
+        "recall": 1.0,
+        "f1-score": 0.8888888888888888,
+        "support": 12.0
+    },
+    "Castor": {
+        "precision": 0.868421052631579,
+        "recall": 0.7674418604651163,
+        "f1-score": 0.8148148148148148,
+        "support": 43.0
+    },
+    "Catharanthus": {
+        "precision": 0.8823529411764706,
+        "recall": 0.75,
+        "f1-score": 0.8108108108108109,
+        "support": 20.0
+    },
+    "Chakte": {
+        "precision": 0.4,
+        "recall": 0.6,
+        "f1-score": 0.48,
+        "support": 10.0
+    },
+    "Chilly": {
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1-score": 0.8,
+        "support": 10.0
+    },
+    "Citron lime (herelikai)": {
+        "precision": 1.0,
+        "recall": 0.35714285714285715,
+        "f1-score": 0.5263157894736842,
+        "support": 14.0
+    },
+    "Coffee": {
+        "precision": 0.8,
+        "recall": 0.3076923076923077,
+        "f1-score": 0.4444444444444444,
+        "support": 13.0
+    },
+    "Common rue(naagdalli)": {
+        "precision": 0.5882352941176471,
+        "recall": 1.0,
+        "f1-score": 0.7407407407407407,
+        "support": 10.0
+    },
+    "Coriender": {
+        "precision": 0.7333333333333333,
+        "recall": 0.6470588235294118,
+        "f1-score": 0.6875,
+        "support": 17.0
+    },
+    "Curry": {
+        "precision": 0.5416666666666666,
+        "recall": 0.52,
+        "f1-score": 0.5306122448979592,
+        "support": 25.0
+    },
+    "Curry_Leaf": {
+        "precision": 0.72,
+        "recall": 0.8571428571428571,
+        "f1-score": 0.782608695652174,
+        "support": 21.0
+    },
+    "Doddapatre": {
+        "precision": 0.9142857142857143,
+        "recall": 0.8421052631578947,
+        "f1-score": 0.8767123287671232,
+        "support": 38.0
+    },
+    "Drumstick": {
+        "precision": 0.875,
+        "recall": 0.875,
+        "f1-score": 0.875,
+        "support": 8.0
+    },
+    "Ekka": {
+        "precision": 0.8846153846153846,
+        "recall": 0.8214285714285714,
+        "f1-score": 0.8518518518518519,
+        "support": 28.0
+    },
+    "Eucalyptus": {
+        "precision": 0.9230769230769231,
+        "recall": 1.0,
+        "f1-score": 0.96,
+        "support": 12.0
+    },
+    "Ganigale": {
+        "precision": 0.9,
+        "recall": 0.8181818181818182,
+        "f1-score": 0.8571428571428571,
+        "support": 11.0
+    },
+    "Ganike": {
+        "precision": 0.9411764705882353,
+        "recall": 0.8421052631578947,
+        "f1-score": 0.8888888888888888,
+        "support": 19.0
+    },
+    "Gasagase": {
+        "precision": 0.5625,
+        "recall": 0.75,
+        "f1-score": 0.6428571428571429,
+        "support": 12.0
+    },
+    "Gauva": {
+        "precision": 0.8181818181818182,
+        "recall": 0.47368421052631576,
+        "f1-score": 0.6,
+        "support": 38.0
+    },
+    "Geranium": {
+        "precision": 0.8636363636363636,
+        "recall": 0.95,
+        "f1-score": 0.9047619047619048,
+        "support": 20.0
+    },
+    "Ginger": {
+        "precision": 0.6666666666666666,
+        "recall": 0.8333333333333334,
+        "f1-score": 0.7407407407407407,
+        "support": 12.0
+    },
+    "Globe Amarnath": {
+        "precision": 0.5384615384615384,
+        "recall": 0.7,
+        "f1-score": 0.6086956521739131,
+        "support": 10.0
+    },
+    "Henna": {
+        "precision": 0.7272727272727273,
+        "recall": 0.7058823529411765,
+        "f1-score": 0.7164179104477612,
+        "support": 34.0
+    },
+    "Hibiscus": {
+        "precision": 0.85,
+        "recall": 0.8095238095238095,
+        "f1-score": 0.8292682926829268,
+        "support": 42.0
+    },
+    "Honge": {
+        "precision": 0.8918918918918919,
+        "recall": 0.9428571428571428,
+        "f1-score": 0.9166666666666666,
+        "support": 35.0
+    },
+    "Insulin": {
+        "precision": 0.9354838709677419,
+        "recall": 0.8529411764705882,
+        "f1-score": 0.8923076923076924,
+        "support": 34.0
+    },
+    "Jackfruit": {
+        "precision": 0.625,
+        "recall": 0.625,
+        "f1-score": 0.625,
+        "support": 16.0
+    },
+    "Jasmine": {
+        "precision": 0.75,
+        "recall": 0.6857142857142857,
+        "f1-score": 0.7164179104477612,
+        "support": 35.0
+    },
+    "Kambajala": {
+        "precision": 0.34782608695652173,
+        "recall": 0.8888888888888888,
+        "f1-score": 0.5,
+        "support": 9.0
+    },
+    "Kasambruga": {
+        "precision": 0.6666666666666666,
+        "recall": 0.8571428571428571,
+        "f1-score": 0.75,
+        "support": 7.0
+    },
+    "Kohlrabi": {
+        "precision": 0.9,
+        "recall": 1.0,
+        "f1-score": 0.9473684210526315,
+        "support": 9.0
+    },
+    "Lantana": {
+        "precision": 0.8571428571428571,
+        "recall": 0.5454545454545454,
+        "f1-score": 0.6666666666666666,
+        "support": 11.0
+    },
+    "Lemon": {
+        "precision": 0.65,
+        "recall": 0.6842105263157895,
+        "f1-score": 0.6666666666666666,
+        "support": 38.0
+    },
+    "Lemon_grass": {
+        "precision": 0.7096774193548387,
+        "recall": 1.0,
+        "f1-score": 0.8301886792452831,
+        "support": 22.0
+    },
+    "Malabar_Nut": {
+        "precision": 1.0,
+        "recall": 0.7142857142857143,
+        "f1-score": 0.8333333333333334,
+        "support": 7.0
+    },
+    "Malabar_Spinach": {
+        "precision": 0.5333333333333333,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.5925925925925926,
+        "support": 12.0
+    },
+    "Mango": {
+        "precision": 0.6666666666666666,
+        "recall": 0.6111111111111112,
+        "f1-score": 0.6376811594202898,
+        "support": 36.0
+    },
+    "Marigold": {
+        "precision": 0.8125,
+        "recall": 0.9285714285714286,
+        "f1-score": 0.8666666666666667,
+        "support": 14.0
+    },
+    "Mint": {
+        "precision": 0.8648648648648649,
+        "recall": 0.7441860465116279,
+        "f1-score": 0.8,
+        "support": 43.0
+    },
+    "Nagadali": {
+        "precision": 0.9047619047619048,
+        "recall": 1.0,
+        "f1-score": 0.95,
+        "support": 19.0
+    },
+    "Neem": {
+        "precision": 0.65,
+        "recall": 0.6842105263157895,
+        "f1-score": 0.6666666666666666,
+        "support": 38.0
+    },
+    "Nelavembu": {
+        "precision": 0.7272727272727273,
+        "recall": 0.6153846153846154,
+        "f1-score": 0.6666666666666666,
+        "support": 13.0
+    },
+    "Nerale": {
+        "precision": 0.8,
+        "recall": 0.8,
+        "f1-score": 0.8,
+        "support": 10.0
+    },
+    "Nithyapushpa": {
+        "precision": 0.9473684210526315,
+        "recall": 1.0,
+        "f1-score": 0.972972972972973,
+        "support": 18.0
+    },
+    "Nooni": {
+        "precision": 0.9523809523809523,
+        "recall": 0.6451612903225806,
+        "f1-score": 0.7692307692307693,
+        "support": 31.0
+    },
+    "Onion": {
+        "precision": 0.875,
+        "recall": 1.0,
+        "f1-score": 0.9333333333333333,
+        "support": 14.0
+    },
+    "Padri": {
+        "precision": 0.75,
+        "recall": 0.8181818181818182,
+        "f1-score": 0.782608695652174,
+        "support": 11.0
+    },
+    "Palak(Spinach)": {
+        "precision": 0.7692307692307693,
+        "recall": 0.8695652173913043,
+        "f1-score": 0.8163265306122449,
+        "support": 23.0
+    },
+    "Pappaya": {
+        "precision": 0.967741935483871,
+        "recall": 0.75,
+        "f1-score": 0.8450704225352113,
+        "support": 40.0
+    },
+    "Parijatha": {
+        "precision": 0.8888888888888888,
+        "recall": 0.8,
+        "f1-score": 0.8421052631578947,
+        "support": 10.0
+    },
+    "Pea": {
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1-score": 0.6666666666666666,
+        "support": 6.0
+    },
+    "Pepper": {
+        "precision": 0.9090909090909091,
+        "recall": 0.8695652173913043,
+        "f1-score": 0.8888888888888888,
+        "support": 23.0
+    },
+    "Pomegranate": {
+        "precision": 0.8571428571428571,
+        "recall": 0.9375,
+        "f1-score": 0.8955223880597015,
+        "support": 32.0
+    },
+    "Pumpkin": {
+        "precision": 0.875,
+        "recall": 1.0,
+        "f1-score": 0.9333333333333333,
+        "support": 14.0
+    },
+    "Raddish": {
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1-score": 0.8,
+        "support": 6.0
+    },
+    "Raktachandini": {
+        "precision": 0.9411764705882353,
+        "recall": 0.8888888888888888,
+        "f1-score": 0.9142857142857143,
+        "support": 18.0
+    },
+    "Rose": {
+        "precision": 0.8620689655172413,
+        "recall": 0.6097560975609756,
+        "f1-score": 0.7142857142857143,
+        "support": 41.0
+    },
+    "Sampige": {
+        "precision": 0.6,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.631578947368421,
+        "support": 9.0
+    },
+    "Sapota": {
+        "precision": 0.84,
+        "recall": 0.84,
+        "f1-score": 0.84,
+        "support": 25.0
+    },
+    "Seethaashoka": {
+        "precision": 0.5,
+        "recall": 0.8571428571428571,
+        "f1-score": 0.631578947368421,
+        "support": 7.0
+    },
+    "Seethapala": {
+        "precision": 0.7619047619047619,
+        "recall": 0.9411764705882353,
+        "f1-score": 0.8421052631578947,
+        "support": 17.0
+    },
+    "Spinach1": {
+        "precision": 0.8571428571428571,
+        "recall": 0.6,
+        "f1-score": 0.7058823529411765,
+        "support": 10.0
+    },
+    "Tamarind": {
+        "precision": 0.7941176470588235,
+        "recall": 1.0,
+        "f1-score": 0.8852459016393442,
+        "support": 27.0
+    },
+    "Taro": {
+        "precision": 0.7272727272727273,
+        "recall": 0.8,
+        "f1-score": 0.7619047619047619,
+        "support": 10.0
+    },
+    "Tecoma": {
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1-score": 0.9473684210526315,
+        "support": 10.0
+    },
+    "Thumbe": {
+        "precision": 0.9166666666666666,
+        "recall": 1.0,
+        "f1-score": 0.9565217391304348,
+        "support": 11.0
+    },
+    "Tomato": {
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1-score": 0.9473684210526315,
+        "support": 10.0
+    },
+    "Tulasi": {
+        "precision": 0.8571428571428571,
+        "recall": 0.4897959183673469,
+        "f1-score": 0.6233766233766234,
+        "support": 49.0
+    },
+    "Turmeric": {
+        "precision": 1.0,
+        "recall": 0.6,
+        "f1-score": 0.75,
+        "support": 5.0
+    },
+    "Wood_sorel": {
+        "precision": 1.0,
+        "recall": 0.6190476190476191,
+        "f1-score": 0.7647058823529411,
+        "support": 21.0
+    },
+    "camphor": {
+        "precision": 0.7272727272727273,
+        "recall": 0.8,
+        "f1-score": 0.7619047619047619,
+        "support": 10.0
+    },
+    "kamakasturi": {
+        "precision": 1.0,
+        "recall": 0.7,
+        "f1-score": 0.8235294117647058,
+        "support": 10.0
+    },
+    "kepala": {
+        "precision": 0.6875,
+        "recall": 0.9166666666666666,
+        "f1-score": 0.7857142857142857,
+        "support": 12.0
+    },
+    "accuracy": 0.7804478427089022,
+    "macro avg": {
+        "precision": 0.7835300241204323,
+        "recall": 0.7978429857902672,
+        "f1-score": 0.7746773269779758,
+        "support": 1831.0
+    },
+    "weighted avg": {
+        "precision": 0.8032158671635232,
+        "recall": 0.7804478427089022,
+        "f1-score": 0.7789703948503035,
+        "support": 1831.0
+    }
+}

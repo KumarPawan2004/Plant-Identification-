@@ -1,0 +1,17 @@
+{
+    "model": "Optimized CNN",
+    "num_classes": 40,
+    "total_parameters": 428296,
+    "validation_accuracy": 0.902466,
+    "validation_loss": 0.3549,
+    "test_loss": 0.3648923933506012,
+    "test_images": 892,
+    "metrics": {
+        "Accuracy": 0.8957399103139013,
+        "Macro Precision": 0.9071895323299737,
+        "Macro Recall": 0.896156949934124,
+        "Macro F1 Score": 0.8948711939591487,
+        "Top-3 Accuracy": 0.9854260089686099,
+        "Top-5 Accuracy": 0.9932735426008968
+    }
+}

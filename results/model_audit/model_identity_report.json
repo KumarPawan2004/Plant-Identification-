@@ -1,0 +1,500 @@
+{
+  "training_notebook_target_path": "C:\\Users\\ASUS\\OneDrive\\Desktop\\Model\\Plant_Identification\\model\\best_cnn_optimized.keras",
+  "backend_predictor_model_path": "C:\\Users\\ASUS\\OneDrive\\Desktop\\Model\\Plant_Identification\\model\\best_cnn_optimized.keras",
+  "paths_match": true,
+  "deployed_model_sha256": "899b3ceae9be7af473306401352b385c602c3323ab42f6bd4643750f9e6b9cae",
+  "training_target_sha256": "899b3ceae9be7af473306401352b385c602c3323ab42f6bd4643750f9e6b9cae",
+  "sha256_match": true,
+  "class_names_path": "C:\\Users\\ASUS\\OneDrive\\Desktop\\Model\\Plant_Identification\\model\\class_names.json",
+  "class_names_sha256": "b00b65b9758f30763dd82675cdacae655e78096203efac00c3304cfd61caf917",
+  "model_artifacts": [
+    {
+      "filename": "best_cnn_augmented.keras",
+      "path": "c:\\Users\\ASUS\\OneDrive\\Desktop\\Model\\Plant_Identification\\model\\best_cnn_augmented.keras",
+      "size_bytes": 39782140,
+      "sha256": "a55fd19fb38a6e85e6efc7fb7d84c37135c54be4ae25ab285ff2636b54be964a",
+      "model_name": "CNN_With_Augmentation",
+      "total_params": 3309800,
+      "input_shape": "(None, 128, 128, 3)",
+      "output_shape": "(None, 40)",
+      "layers": [
+        {
+          "name": "data_augmentation",
+          "class_name": "Sequential",
+          "output_shape": "(None, 128, 128, 3)",
+          "param_count": 0
+        },
+        {
+          "name": "rescaling_1",
+          "class_name": "Rescaling",
+          "output_shape": "(None, 128, 128, 3)",
+          "param_count": 0
+        },
+        {
+          "name": "conv2d_3",
+          "class_name": "Conv2D",
+          "output_shape": "(None, 126, 126, 32)",
+          "param_count": 896
+        },
+        {
+          "name": "max_pooling2d_3",
+          "class_name": "MaxPooling2D",
+          "output_shape": "(None, 63, 63, 32)",
+          "param_count": 0
+        },
+        {
+          "name": "conv2d_4",
+          "class_name": "Conv2D",
+          "output_shape": "(None, 61, 61, 64)",
+          "param_count": 18496
+        },
+        {
+          "name": "max_pooling2d_4",
+          "class_name": "MaxPooling2D",
+          "output_shape": "(None, 30, 30, 64)",
+          "param_count": 0
+        },
+        {
+          "name": "conv2d_5",
+          "class_name": "Conv2D",
+          "output_shape": "(None, 28, 28, 128)",
+          "param_count": 73856
+        },
+        {
+          "name": "max_pooling2d_5",
+          "class_name": "MaxPooling2D",
+          "output_shape": "(None, 14, 14, 128)",
+          "param_count": 0
+        },
+        {
+          "name": "flatten_1",
+          "class_name": "Flatten",
+          "output_shape": "(None, 25088)",
+          "param_count": 0
+        },
+        {
+          "name": "dense_2",
+          "class_name": "Dense",
+          "output_shape": "(None, 128)",
+          "param_count": 3211392
+        },
+        {
+          "name": "dropout_1",
+          "class_name": "Dropout",
+          "output_shape": "(None, 128)",
+          "param_count": 0
+        },
+        {
+          "name": "dense_3",
+          "class_name": "Dense",
+          "output_shape": "(None, 40)",
+          "param_count": 5160
+        }
+      ],
+      "has_internal_rescaling": true,
+      "has_internal_augmentation": true
+    },
+    {
+      "filename": "best_cnn_batchnorm.keras",
+      "path": "c:\\Users\\ASUS\\OneDrive\\Desktop\\Model\\Plant_Identification\\model\\best_cnn_batchnorm.keras",
+      "size_bytes": 39802542,
+      "sha256": "7b7740571da0bc39044a3e25be1e0495b2c814c1d8c0d40b1f9ee85dd080b8b8",
+      "model_name": "CNN_With_Batch_Normalization",
+      "total_params": 3310856,
+      "input_shape": "(None, 128, 128, 3)",
+      "output_shape": "(None, 40)",
+      "layers": [
+        {
+          "name": "rescaling",
+          "class_name": "Rescaling",
+          "output_shape": "(None, 128, 128, 3)",
+          "param_count": 0
+        },
+        {
+          "name": "conv2d",
+          "class_name": "Conv2D",
+          "output_shape": "(None, 126, 126, 32)",
+          "param_count": 864
+        },
+        {
+          "name": "batch_normalization",
+          "class_name": "BatchNormalization",
+          "output_shape": "(None, 126, 126, 32)",
+          "param_count": 128
+        },
+        {
+          "name": "activation",
+          "class_name": "Activation",
+          "output_shape": "(None, 126, 126, 32)",
+          "param_count": 0
+        },
+        {
+          "name": "max_pooling2d",
+          "class_name": "MaxPooling2D",
+          "output_shape": "(None, 63, 63, 32)",
+          "param_count": 0
+        },
+        {
+          "name": "conv2d_1",
+          "class_name": "Conv2D",
+          "output_shape": "(None, 61, 61, 64)",
+          "param_count": 18432
+        },
+        {
+          "name": "batch_normalization_1",
+          "class_name": "BatchNormalization",
+          "output_shape": "(None, 61, 61, 64)",
+          "param_count": 256
+        },
+        {
+          "name": "activation_1",
+          "class_name": "Activation",
+          "output_shape": "(None, 61, 61, 64)",
+          "param_count": 0
+        },
+        {
+          "name": "max_pooling2d_1",
+          "class_name": "MaxPooling2D",
+          "output_shape": "(None, 30, 30, 64)",
+          "param_count": 0
+        },
+        {
+          "name": "conv2d_2",
+          "class_name": "Conv2D",
+          "output_shape": "(None, 28, 28, 128)",
+          "param_count": 73728
+        },
+        {
+          "name": "batch_normalization_2",
+          "class_name": "BatchNormalization",
+          "output_shape": "(None, 28, 28, 128)",
+          "param_count": 512
+        },
+        {
+          "name": "activation_2",
+          "class_name": "Activation",
+          "output_shape": "(None, 28, 28, 128)",
+          "param_count": 0
+        },
+        {
+          "name": "max_pooling2d_2",
+          "class_name": "MaxPooling2D",
+          "output_shape": "(None, 14, 14, 128)",
+          "param_count": 0
+        },
+        {
+          "name": "flatten",
+          "class_name": "Flatten",
+          "output_shape": "(None, 25088)",
+          "param_count": 0
+        },
+        {
+          "name": "dense",
+          "class_name": "Dense",
+          "output_shape": "(None, 128)",
+          "param_count": 3211264
+        },
+        {
+          "name": "batch_normalization_3",
+          "class_name": "BatchNormalization",
+          "output_shape": "(None, 128)",
+          "param_count": 512
+        },
+        {
+          "name": "activation_3",
+          "class_name": "Activation",
+          "output_shape": "(None, 128)",
+          "param_count": 0
+        },
+        {
+          "name": "dropout",
+          "class_name": "Dropout",
+          "output_shape": "(None, 128)",
+          "param_count": 0
+        },
+        {
+          "name": "dense_1",
+          "class_name": "Dense",
+          "output_shape": "(None, 40)",
+          "param_count": 5160
+        }
+      ],
+      "has_internal_rescaling": true,
+      "has_internal_augmentation": false
+    },
+    {
+      "filename": "best_cnn_model.keras",
+      "path": "c:\\Users\\ASUS\\OneDrive\\Desktop\\Model\\Plant_Identification\\model\\best_cnn_model.keras",
+      "size_bytes": 39767190,
+      "sha256": "ae11903ad1406672b9ca692400b1a7c696fa8324c1ad5b20169f93ee616ac8af",
+      "model_name": "Plant_Identification_CNN",
+      "total_params": 3309800,
+      "input_shape": "(None, 128, 128, 3)",
+      "output_shape": "(None, 40)",
+      "layers": [
+        {
+          "name": "rescaling",
+          "class_name": "Rescaling",
+          "output_shape": "(None, 128, 128, 3)",
+          "param_count": 0
+        },
+        {
+          "name": "conv2d",
+          "class_name": "Conv2D",
+          "output_shape": "(None, 126, 126, 32)",
+          "param_count": 896
+        },
+        {
+          "name": "max_pooling2d",
+          "class_name": "MaxPooling2D",
+          "output_shape": "(None, 63, 63, 32)",
+          "param_count": 0
+        },
+        {
+          "name": "conv2d_1",
+          "class_name": "Conv2D",
+          "output_shape": "(None, 61, 61, 64)",
+          "param_count": 18496
+        },
+        {
+          "name": "max_pooling2d_1",
+          "class_name": "MaxPooling2D",
+          "output_shape": "(None, 30, 30, 64)",
+          "param_count": 0
+        },
+        {
+          "name": "conv2d_2",
+          "class_name": "Conv2D",
+          "output_shape": "(None, 28, 28, 128)",
+          "param_count": 73856
+        },
+        {
+          "name": "max_pooling2d_2",
+          "class_name": "MaxPooling2D",
+          "output_shape": "(None, 14, 14, 128)",
+          "param_count": 0
+        },
+        {
+          "name": "flatten",
+          "class_name": "Flatten",
+          "output_shape": "(None, 25088)",
+          "param_count": 0
+        },
+        {
+          "name": "dense",
+          "class_name": "Dense",
+          "output_shape": "(None, 128)",
+          "param_count": 3211392
+        },
+        {
+          "name": "dropout",
+          "class_name": "Dropout",
+          "output_shape": "(None, 128)",
+          "param_count": 0
+        },
+        {
+          "name": "dense_1",
+          "class_name": "Dense",
+          "output_shape": "(None, 40)",
+          "param_count": 5160
+        }
+      ],
+      "has_internal_rescaling": true,
+      "has_internal_augmentation": false
+    },
+    {
+      "filename": "best_cnn_optimized.keras",
+      "path": "c:\\Users\\ASUS\\OneDrive\\Desktop\\Model\\Plant_Identification\\model\\best_cnn_optimized.keras",
+      "size_bytes": 5238081,
+      "sha256": "899b3ceae9be7af473306401352b385c602c3323ab42f6bd4643750f9e6b9cae",
+      "model_name": "Optimized_Plant_Identification_CNN",
+      "total_params": 428296,
+      "input_shape": "(None, 128, 128, 3)",
+      "output_shape": "(None, 40)",
+      "layers": [
+        {
+          "name": "optimized_augmentation",
+          "class_name": "Sequential",
+          "output_shape": "(None, 128, 128, 3)",
+          "param_count": 0
+        },
+        {
+          "name": "rescaling",
+          "class_name": "Rescaling",
+          "output_shape": "(None, 128, 128, 3)",
+          "param_count": 0
+        },
+        {
+          "name": "conv2d",
+          "class_name": "Conv2D",
+          "output_shape": "(None, 128, 128, 32)",
+          "param_count": 864
+        },
+        {
+          "name": "batch_normalization",
+          "class_name": "BatchNormalization",
+          "output_shape": "(None, 128, 128, 32)",
+          "param_count": 128
+        },
+        {
+          "name": "activation",
+          "class_name": "Activation",
+          "output_shape": "(None, 128, 128, 32)",
+          "param_count": 0
+        },
+        {
+          "name": "max_pooling2d",
+          "class_name": "MaxPooling2D",
+          "output_shape": "(None, 64, 64, 32)",
+          "param_count": 0
+        },
+        {
+          "name": "conv2d_1",
+          "class_name": "Conv2D",
+          "output_shape": "(None, 64, 64, 64)",
+          "param_count": 18432
+        },
+        {
+          "name": "batch_normalization_1",
+          "class_name": "BatchNormalization",
+          "output_shape": "(None, 64, 64, 64)",
+          "param_count": 256
+        },
+        {
+          "name": "activation_1",
+          "class_name": "Activation",
+          "output_shape": "(None, 64, 64, 64)",
+          "param_count": 0
+        },
+        {
+          "name": "max_pooling2d_1",
+          "class_name": "MaxPooling2D",
+          "output_shape": "(None, 32, 32, 64)",
+          "param_count": 0
+        },
+        {
+          "name": "conv2d_2",
+          "class_name": "Conv2D",
+          "output_shape": "(None, 32, 32, 128)",
+          "param_count": 73728
+        },
+        {
+          "name": "batch_normalization_2",
+          "class_name": "BatchNormalization",
+          "output_shape": "(None, 32, 32, 128)",
+          "param_count": 512
+        },
+        {
+          "name": "activation_2",
+          "class_name": "Activation",
+          "output_shape": "(None, 32, 32, 128)",
+          "param_count": 0
+        },
+        {
+          "name": "max_pooling2d_2",
+          "class_name": "MaxPooling2D",
+          "output_shape": "(None, 16, 16, 128)",
+          "param_count": 0
+        },
+        {
+          "name": "dropout",
+          "class_name": "Dropout",
+          "output_shape": "(None, 16, 16, 128)",
+          "param_count": 0
+        },
+        {
+          "name": "conv2d_3",
+          "class_name": "Conv2D",
+          "output_shape": "(None, 16, 16, 256)",
+          "param_count": 294912
+        },
+        {
+          "name": "batch_normalization_3",
+          "class_name": "BatchNormalization",
+          "output_shape": "(None, 16, 16, 256)",
+          "param_count": 1024
+        },
+        {
+          "name": "activation_3",
+          "class_name": "Activation",
+          "output_shape": "(None, 16, 16, 256)",
+          "param_count": 0
+        },
+        {
+          "name": "max_pooling2d_3",
+          "class_name": "MaxPooling2D",
+          "output_shape": "(None, 8, 8, 256)",
+          "param_count": 0
+        },
+        {
+          "name": "global_average_pooling2d",
+          "class_name": "GlobalAveragePooling2D",
+          "output_shape": "(None, 256)",
+          "param_count": 0
+        },
+        {
+          "name": "dense",
+          "class_name": "Dense",
+          "output_shape": "(None, 128)",
+          "param_count": 32768
+        },
+        {
+          "name": "batch_normalization_4",
+          "class_name": "BatchNormalization",
+          "output_shape": "(None, 128)",
+          "param_count": 512
+        },
+        {
+          "name": "activation_4",
+          "class_name": "Activation",
+          "output_shape": "(None, 128)",
+          "param_count": 0
+        },
+        {
+          "name": "dropout_1",
+          "class_name": "Dropout",
+          "output_shape": "(None, 128)",
+          "param_count": 0
+        },
+        {
+          "name": "dense_1",
+          "class_name": "Dense",
+          "output_shape": "(None, 40)",
+          "param_count": 5160
+        }
+      ],
+      "has_internal_rescaling": true,
+      "has_internal_augmentation": true
+    }
+  ],
+  "model_comparison_csv": [
+    {
+      "Model": "Baseline CNN",
+      "Validation Accuracy (%)": 76.12107396125793,
+      "Validation Loss": 0.817438006401062
+    },
+    {
+      "Model": "CNN + Data Augmentation",
+      "Validation Accuracy (%)": 60.76233386993408,
+      "Validation Loss": 1.3155322074890137
+    },
+    {
+      "Model": "CNN + Batch Normalization",
+      "Validation Accuracy (%)": 79.37219738960266,
+      "Validation Loss": 0.6630905270576477
+    },
+    {
+      "Model": "Optimized CNN",
+      "Validation Accuracy (%)": 90.2466356754303,
+      "Validation Loss": 0.35486719012260437
+    }
+  ],
+  "model_4_best_epoch": {
+    "epochs_completed": 50,
+    "best_epoch_1_based": 47,
+    "best_val_loss": 0.35486719012260437,
+    "best_val_accuracy": 0.902466356754303,
+    "train_loss_at_best_epoch": 0.3572227954864502,
+    "train_accuracy_at_best_epoch": 0.8976207375526428
+  }
+}

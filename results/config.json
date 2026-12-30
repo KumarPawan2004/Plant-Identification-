@@ -1,0 +1,19 @@
+{
+    "image_size": [
+        128,
+        128
+    ],
+    "batch_size": 32,
+    "epochs": 20,
+    "learning_rate": 0.001,
+    "num_classes": 40,
+    "random_seed": 42,
+    "resize_method": "resize_with_pad",
+    "optimizer": "Adam",
+    "loss": "sparse_categorical_crossentropy",
+    "split_ratio": [
+        0.7,
+        0.15,
+        0.15
+    ]
+}

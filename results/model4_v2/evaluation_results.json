@@ -1,0 +1,13 @@
+{
+    "model": "Model 4 V2 - Optimized CNN",
+    "total_classes": 54,
+    "total_images": 11896,
+    "training_images": 8327,
+    "validation_images": 1784,
+    "testing_images": 1785,
+    "epochs_completed": 50,
+    "best_validation_accuracy": 0.9366592168807983,
+    "minimum_validation_loss": 0.23425814509391785,
+    "test_accuracy": 0.9394958019256592,
+    "test_loss": 0.22114744782447815
+}

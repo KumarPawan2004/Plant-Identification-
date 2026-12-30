@@ -1,0 +1,193 @@
+{
+  "test_total_rows": 892,
+  "test_evaluated_images": 892,
+  "missing_test_images": 0,
+  "correct_predictions": 799,
+  "incorrect_predictions": 93,
+  "test_accuracy": 0.89574,
+  "test_accuracy_pct": 89.574,
+  "test_loss": 0.345208,
+  "balanced_accuracy": 0.896157,
+  "balanced_accuracy_pct": 89.6157,
+  "macro_precision": 0.90719,
+  "macro_recall": 0.896157,
+  "macro_f1": 0.894871,
+  "weighted_f1": 0.894544,
+  "top_3_accuracy": 0.985426,
+  "top_3_accuracy_pct": 98.5426,
+  "confidence_correct_distribution": {
+    "count": 799,
+    "mean": 87.2165,
+    "std": 16.3769,
+    "min": 24.7155,
+    "p25": 80.7008,
+    "median": 94.8721,
+    "p75": 99.1481,
+    "max": 99.9992,
+    "pct_ge_80": 76.1,
+    "pct_50_to_80": 19.4,
+    "pct_lt_50": 4.51
+  },
+  "confidence_incorrect_distribution": {
+    "count": 93,
+    "mean": 56.3518,
+    "std": 17.1747,
+    "min": 21.9678,
+    "p25": 44.0856,
+    "median": 54.6066,
+    "p75": 69.161,
+    "max": 95.9215,
+    "pct_ge_80": 11.83,
+    "pct_50_to_80": 48.39,
+    "pct_lt_50": 39.78
+  },
+  "most_confused_pairs_top15": [
+    {
+      "true_class": "Avacado",
+      "predicted_class": "Betel_Nut",
+      "count": 6
+    },
+    {
+      "true_class": "Henna",
+      "predicted_class": "Basale",
+      "count": 6
+    },
+    {
+      "true_class": "Gauva",
+      "predicted_class": "Neem",
+      "count": 5
+    },
+    {
+      "true_class": "Nagadali",
+      "predicted_class": "Ganike",
+      "count": 4
+    },
+    {
+      "true_class": "Amruta_Balli",
+      "predicted_class": "Brahmi",
+      "count": 3
+    },
+    {
+      "true_class": "Amruta_Balli",
+      "predicted_class": "Jasmine",
+      "count": 3
+    },
+    {
+      "true_class": "Ashwagandha",
+      "predicted_class": "Pepper",
+      "count": 3
+    },
+    {
+      "true_class": "Honge",
+      "predicted_class": "Betel_Nut",
+      "count": 3
+    },
+    {
+      "true_class": "Nooni",
+      "predicted_class": "Aloevera",
+      "count": 3
+    },
+    {
+      "true_class": "Rose",
+      "predicted_class": "Curry_Leaf",
+      "count": 3
+    },
+    {
+      "true_class": "Betel",
+      "predicted_class": "Amruta_Balli",
+      "count": 2
+    },
+    {
+      "true_class": "Honge",
+      "predicted_class": "Castor",
+      "count": 2
+    },
+    {
+      "true_class": "Mango",
+      "predicted_class": "Castor",
+      "count": 2
+    },
+    {
+      "true_class": "Nooni",
+      "predicted_class": "Henna",
+      "count": 2
+    },
+    {
+      "true_class": "Aloevera",
+      "predicted_class": "Betel",
+      "count": 1
+    }
+  ],
+  "lowest_f1_classes_top10": [
+    {
+      "class_name": "Amruta_Balli",
+      "precision": 0.857143,
+      "recall": 0.545455,
+      "f1_score": 0.666667,
+      "support": 22
+    },
+    {
+      "class_name": "Henna",
+      "precision": 0.736842,
+      "recall": 0.608696,
+      "f1_score": 0.666667,
+      "support": 23
+    },
+    {
+      "class_name": "Gauva",
+      "precision": 0.882353,
+      "recall": 0.681818,
+      "f1_score": 0.769231,
+      "support": 22
+    },
+    {
+      "class_name": "Aloevera",
+      "precision": 0.709677,
+      "recall": 0.916667,
+      "f1_score": 0.8,
+      "support": 24
+    },
+    {
+      "class_name": "Betel_Nut",
+      "precision": 0.666667,
+      "recall": 1.0,
+      "f1_score": 0.8,
+      "support": 22
+    },
+    {
+      "class_name": "Nooni",
+      "precision": 1.0,
+      "recall": 0.681818,
+      "f1_score": 0.810811,
+      "support": 22
+    },
+    {
+      "class_name": "Avacado",
+      "precision": 1.0,
+      "recall": 0.681818,
+      "f1_score": 0.810811,
+      "support": 22
+    },
+    {
+      "class_name": "Basale",
+      "precision": 0.733333,
+      "recall": 1.0,
+      "f1_score": 0.846154,
+      "support": 22
+    },
+    {
+      "class_name": "Brahmi",
+      "precision": 0.8,
+      "recall": 0.909091,
+      "f1_score": 0.851064,
+      "support": 22
+    },
+    {
+      "class_name": "Castor",
+      "precision": 0.766667,
+      "recall": 0.958333,
+      "f1_score": 0.851852,
+      "support": 24
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+Metric,Value
+Total images,63899.0
+Valid images,63899.0
+Corrupted images,0.0
+Valid percentage,100.0
+Minimum width,204.0
+Maximum width,6000.0
+Average width,1325.4
+Minimum height,204.0
+Maximum height,4000.0
+Average height,952.04

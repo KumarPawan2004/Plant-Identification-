@@ -1,0 +1,14 @@
+{
+  "status": "no_external_images_available",
+  "message": "No external, non-plant, or unsupported-plant test images were found in the evaluation directories. Evaluation pipeline is ready; no fabricated external metrics were generated.",
+  "folder_counts": {
+    "supported_external": 0,
+    "non_plant_ood": 0,
+    "unsupported_plant_ood": 0
+  },
+  "folders": {
+    "supported_external": "C:\\Users\\ASUS\\OneDrive\\Desktop\\Model\\Plant_Identification\\dataset\\external_test_dataset",
+    "non_plant_ood": "C:\\Users\\ASUS\\OneDrive\\Desktop\\Model\\Plant_Identification\\dataset\\non_plant_test_dataset",
+    "unsupported_plant_ood": "C:\\Users\\ASUS\\OneDrive\\Desktop\\Model\\Plant_Identification\\dataset\\unsupported_plant_test_dataset"
+  }
+}

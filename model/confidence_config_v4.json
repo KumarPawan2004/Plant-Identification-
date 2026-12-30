@@ -1,0 +1,16 @@
+{
+    "model_version": "model_4_v4_enhanced_cnn",
+    "model_file": "best_cnn_optimized_v4.keras",
+    "status": "provisional",
+    "total_classes": 90,
+    "high_confidence_threshold": 0.85,
+    "low_confidence_threshold": 0.6,
+    "top_k_predictions": 3,
+    "validation_selective_accuracy": 0.9584942084942085,
+    "validation_coverage": 0.565811032222829,
+    "test_selective_accuracy": 0.948405253283302,
+    "test_coverage": 0.582195521572911,
+    "test_selective_risk": 0.05159474671669795,
+    "test_top3_accuracy": 0.9361004915346806,
+    "non_plant_rejection_verified": false
+}

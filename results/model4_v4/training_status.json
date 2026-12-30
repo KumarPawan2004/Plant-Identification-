@@ -1,0 +1,17 @@
+{
+    "model_name": "Model 4 V4 - Enhanced CNN",
+    "status": "Manually stopped",
+    "configured_epochs": 75,
+    "completed_epochs": 51,
+    "last_completed_epoch": 51,
+    "best_recorded_epoch": 46,
+    "best_validation_accuracy": 0.7848170399665833,
+    "minimum_validation_loss": 0.8318354487419128,
+    "total_classes": 90,
+    "image_size": 160,
+    "batch_size": 8,
+    "training_images": 8544,
+    "validation_images": 1831,
+    "testing_images": 1831,
+    "saved_at": "2026-12-23T18:20:47.821600"
+}

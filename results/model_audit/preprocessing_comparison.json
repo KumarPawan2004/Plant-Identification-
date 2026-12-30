@@ -1,0 +1,167 @@
+{
+  "training_pipeline": "tf.io.read_file -> tf.io.decode_jpeg(channels=3) -> tf.image.resize_with_pad(128,128,antialias=True) -> model([0,255] input) -> Rescaling(1./255)",
+  "inference_utils_pipeline": "tf.io.read_file -> tf.io.decode_image(channels=3, expand_animations=False) -> tf.image.resize_with_pad(128,128,antialias=True) -> model([0,255] input)",
+  "fastapi_upload_pipeline": "PIL.Image.open -> ImageOps.exif_transpose -> convert('RGB') -> temp .png -> utils.preprocessing.preprocess_image",
+  "double_normalization_detected": false,
+  "pixel_value_range_preserved_0_255": true,
+  "inference_augmentation_inactive_max_diff": 0.0,
+  "train_vs_utils_max_abs_tensor_diff": 0.0,
+  "train_vs_fastapi_png_max_abs_tensor_diff": 234.7566680908203,
+  "train_vs_fastapi_png_max_prob_diff": 0.615276575088501,
+  "dataset_exif_orientation_counts": {
+    "1": 5933,
+    "6": 11,
+    "8": 1
+  },
+  "non_standard_exif_image_count": 12,
+  "non_standard_exif_examples": [
+    {
+      "image_path": "c:\\Users\\ASUS\\OneDrive\\Desktop\\Model\\Plant_Identification\\dataset\\Medicinal plant dataset\\Geranium\\1113.jpg",
+      "class": "Geranium",
+      "orientation": 6
+    },
+    {
+      "image_path": "c:\\Users\\ASUS\\OneDrive\\Desktop\\Model\\Plant_Identification\\dataset\\Medicinal plant dataset\\Mint\\3995.jpg",
+      "class": "Mint",
+      "orientation": 8
+    },
+    {
+      "image_path": "c:\\Users\\ASUS\\OneDrive\\Desktop\\Model\\Plant_Identification\\dataset\\Medicinal plant dataset\\Geranium\\1121.jpg",
+      "class": "Geranium",
+      "orientation": 6
+    },
+    {
+      "image_path": "c:\\Users\\ASUS\\OneDrive\\Desktop\\Model\\Plant_Identification\\dataset\\Medicinal plant dataset\\Mint\\4001.jpg",
+      "class": "Mint",
+      "orientation": 6
+    },
+    {
+      "image_path": "c:\\Users\\ASUS\\OneDrive\\Desktop\\Model\\Plant_Identification\\dataset\\Medicinal plant dataset\\Mint\\3989.jpg",
+      "class": "Mint",
+      "orientation": 6
+    },
+    {
+      "image_path": "c:\\Users\\ASUS\\OneDrive\\Desktop\\Model\\Plant_Identification\\dataset\\Medicinal plant dataset\\Geranium\\1137.jpg",
+      "class": "Geranium",
+      "orientation": 6
+    },
+    {
+      "image_path": "c:\\Users\\ASUS\\OneDrive\\Desktop\\Model\\Plant_Identification\\dataset\\Medicinal plant dataset\\Geranium\\1124.jpg",
+      "class": "Geranium",
+      "orientation": 6
+    },
+    {
+      "image_path": "c:\\Users\\ASUS\\OneDrive\\Desktop\\Model\\Plant_Identification\\dataset\\Medicinal plant dataset\\Mint\\4073.jpg",
+      "class": "Mint",
+      "orientation": 6
+    },
+    {
+      "image_path": "c:\\Users\\ASUS\\OneDrive\\Desktop\\Model\\Plant_Identification\\dataset\\Medicinal plant dataset\\Geranium\\1143.jpg",
+      "class": "Geranium",
+      "orientation": 6
+    },
+    {
+      "image_path": "c:\\Users\\ASUS\\OneDrive\\Desktop\\Model\\Plant_Identification\\dataset\\Medicinal plant dataset\\Geranium\\1118.jpg",
+      "class": "Geranium",
+      "orientation": 6
+    },
+    {
+      "image_path": "c:\\Users\\ASUS\\OneDrive\\Desktop\\Model\\Plant_Identification\\dataset\\Medicinal plant dataset\\Mint\\4072.jpg",
+      "class": "Mint",
+      "orientation": 6
+    },
+    {
+      "image_path": "c:\\Users\\ASUS\\OneDrive\\Desktop\\Model\\Plant_Identification\\dataset\\Medicinal plant dataset\\Geranium\\1041.jpg",
+      "class": "Geranium",
+      "orientation": 6
+    }
+  ],
+  "sample_comparisons": [
+    {
+      "image": "4932.jpg",
+      "shape": [
+        1,
+        128,
+        128,
+        3
+      ],
+      "dtype": "float32",
+      "train_min": 0.0,
+      "train_max": 254.95980834960938,
+      "util_min": 0.0,
+      "util_max": 254.95980834960938,
+      "max_abs_diff_train_vs_util": 0.0,
+      "max_abs_diff_train_vs_fastapi_png": 2.799346923828125,
+      "max_prob_diff_train_vs_fastapi_png": 0.04082971811294556
+    },
+    {
+      "image": "916.jpg",
+      "shape": [
+        1,
+        128,
+        128,
+        3
+      ],
+      "dtype": "float32",
+      "train_min": 0.0,
+      "train_max": 212.5018310546875,
+      "util_min": 0.0,
+      "util_max": 212.5018310546875,
+      "max_abs_diff_train_vs_util": 0.0,
+      "max_abs_diff_train_vs_fastapi_png": 2.6910171508789062,
+      "max_prob_diff_train_vs_fastapi_png": 0.027747616171836853
+    },
+    {
+      "image": "4754.jpg",
+      "shape": [
+        1,
+        128,
+        128,
+        3
+      ],
+      "dtype": "float32",
+      "train_min": 0.0,
+      "train_max": 231.04090881347656,
+      "util_min": 0.0,
+      "util_max": 231.04090881347656,
+      "max_abs_diff_train_vs_util": 0.0,
+      "max_abs_diff_train_vs_fastapi_png": 2.688232421875,
+      "max_prob_diff_train_vs_fastapi_png": 0.054459020495414734
+    },
+    {
+      "image": "4729.jpg",
+      "shape": [
+        1,
+        128,
+        128,
+        3
+      ],
+      "dtype": "float32",
+      "train_min": 0.0,
+      "train_max": 233.16981506347656,
+      "util_min": 0.0,
+      "util_max": 233.16981506347656,
+      "max_abs_diff_train_vs_util": 0.0,
+      "max_abs_diff_train_vs_fastapi_png": 2.7148361206054688,
+      "max_prob_diff_train_vs_fastapi_png": 0.031189240515232086
+    },
+    {
+      "image": "2143.jpg",
+      "shape": [
+        1,
+        128,
+        128,
+        3
+      ],
+      "dtype": "float32",
+      "train_min": 0.0,
+      "train_max": 245.3449249267578,
+      "util_min": 0.0,
+      "util_max": 245.3449249267578,
+      "max_abs_diff_train_vs_util": 0.0,
+      "max_abs_diff_train_vs_fastapi_png": 2.7743911743164062,
+      "max_prob_diff_train_vs_fastapi_png": 0.0017731189727783203
+    }
+  ],
+  "note": "Training notebook 02 does not apply EXIF transposition (tf.io.decode_jpeg ignores EXIF Orientation), whereas FastAPI applies ImageOps.exif_transpose(img). If a user uploads a rotated phone photo with EXIF orientation != 1, FastAPI rotates it upright; on dataset images with orientation=1, tensors match numerically."
+}

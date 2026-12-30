@@ -1,0 +1,40 @@
+# Environment variables (never commit real secrets)
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter cache
+.ipynb_checkpoints/
+
+# Node dependencies and frontend build output
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+.vite/
+
+# Dataset and large model artifacts (keep active V4 production model for deployment)
+dataset/
+*.keras
+!model/best_cnn_optimized_v4.keras
+*.h5
+*.npz
+
+# Temporary uploads and local databases
+uploads/
+tmp/
+*.db
+
+# OS artifacts
+.DS_Store
+Thumbs.db

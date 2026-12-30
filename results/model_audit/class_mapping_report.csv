@@ -1,0 +1,41 @@
+index,class_names_json,sorted_folder_name,folder_index_matches,train_count,train_label_indices,train_label_matches,val_count,val_label_indices,val_label_matches,test_count,test_label_indices,test_label_matches,in_plant_data_json,in_live_supabase_db,frontend_display_name,in_frontend_mapping
+0,Aloevera,Aloevera,True,115,[0],True,25,[0],True,24,[0],True,True,True,Aloe Vera,True
+1,Amla,Amla,True,102,[1],True,22,[1],True,22,[1],True,False,True,Amla,True
+2,Amruta_Balli,Amruta_Balli,True,102,[2],True,22,[2],True,22,[2],True,False,True,Amruta Balli,True
+3,Arali,Arali,True,102,[3],True,22,[3],True,22,[3],True,False,True,Arali,True
+4,Ashoka,Ashoka,True,102,[4],True,22,[4],True,22,[4],True,False,True,Ashoka,True
+5,Ashwagandha,Ashwagandha,True,102,[5],True,22,[5],True,22,[5],True,True,True,Ashwagandha,True
+6,Avacado,Avacado,True,102,[6],True,22,[6],True,22,[6],True,False,True,Avocado,True
+7,Bamboo,Bamboo,True,102,[7],True,22,[7],True,22,[7],True,False,True,Bamboo,True
+8,Basale,Basale,True,102,[8],True,22,[8],True,22,[8],True,False,True,Basale,True
+9,Betel,Betel,True,106,[9],True,23,[9],True,22,[9],True,False,True,Betel,True
+10,Betel_Nut,Betel_Nut,True,102,[10],True,22,[10],True,22,[10],True,False,True,Betel Nut,True
+11,Brahmi,Brahmi,True,102,[11],True,22,[11],True,22,[11],True,False,True,Brahmi,True
+12,Castor,Castor,True,112,[12],True,24,[12],True,24,[12],True,False,True,Castor,True
+13,Curry_Leaf,Curry_Leaf,True,102,[13],True,22,[13],True,22,[13],True,False,True,Curry Leaf,True
+14,Doddapatre,Doddapatre,True,102,[14],True,22,[14],True,22,[14],True,False,True,Doddapatre,True
+15,Ekka,Ekka,True,102,[15],True,22,[15],True,22,[15],True,False,True,Ekka,True
+16,Ganike,Ganike,True,81,[16],True,17,[16],True,17,[16],True,False,True,Ganike,True
+17,Gauva,Gauva,True,102,[17],True,22,[17],True,22,[17],True,False,True,Guava,True
+18,Geranium,Geranium,True,102,[18],True,22,[18],True,22,[18],True,False,True,Geranium,True
+19,Henna,Henna,True,105,[19],True,22,[19],True,23,[19],True,False,True,Henna,True
+20,Hibiscus,Hibiscus,True,116,[20],True,24,[20],True,25,[20],True,False,True,Hibiscus,True
+21,Honge,Honge,True,103,[21],True,21,[21],True,22,[21],True,False,True,Honge,True
+22,Insulin,Insulin,True,102,[22],True,22,[22],True,22,[22],True,False,True,Insulin Plant,True
+23,Jasmine,Jasmine,True,131,[23],True,28,[23],True,28,[23],True,False,True,Jasmine,True
+24,Lemon,Lemon,True,102,[24],True,22,[24],True,22,[24],True,False,True,Lemon,True
+25,Lemon_grass,Lemon_grass,True,102,[25],True,22,[25],True,22,[25],True,False,True,Lemon Grass,True
+26,Mango,Mango,True,102,[26],True,22,[26],True,22,[26],True,False,True,Mango,True
+27,Mint,Mint,True,107,[27],True,23,[27],True,23,[27],True,False,True,Mint,True
+28,Nagadali,Nagadali,True,107,[28],True,23,[28],True,22,[28],True,False,True,Nagadali,True
+29,Neem,Neem,True,102,[29],True,22,[29],True,22,[29],True,False,True,Neem,True
+30,Nithyapushpa,Nithyapushpa,True,102,[30],True,22,[30],True,22,[30],True,False,True,Nithyapushpa,True
+31,Nooni,Nooni,True,102,[31],True,22,[31],True,22,[31],True,False,True,Noni,True
+32,Pappaya,Pappaya,True,103,[32],True,21,[32],True,22,[32],True,False,True,Papaya,True
+33,Pepper,Pepper,True,102,[33],True,22,[33],True,22,[33],True,False,True,Pepper,True
+34,Pomegranate,Pomegranate,True,102,[34],True,22,[34],True,22,[34],True,False,True,Pomegranate,True
+35,Raktachandini,Raktachandini,True,102,[35],True,22,[35],True,22,[35],True,False,True,Raktachandini,True
+36,Rose,Rose,True,118,[36],True,25,[36],True,25,[36],True,False,True,Rose,True
+37,Sapota,Sapota,True,103,[37],True,22,[37],True,21,[37],True,False,True,Sapota,True
+38,Tulasi,Tulasi,True,102,[38],True,22,[38],True,22,[38],True,True,True,Tulasi,True
+39,Wood_sorel,Wood_sorel,True,102,[39],True,22,[39],True,22,[39],True,False,True,Wood Sorel,True

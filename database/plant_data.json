@@ -1,0 +1,44 @@
+[
+    {
+        "class_name": "Aloevera",
+        "common_name": "Aloe Vera",
+        "scientific_name": "Aloe vera",
+        "family": "Asphodelaceae",
+        "description": "A succulent plant with thick, fleshy leaves containing a clear gel.",
+        "medicinal_uses": "Topical aloe gel has been studied for certain skin conditions and minor burns.",
+        "traditional_uses": "Traditionally used in skin and hair care.",
+        "plant_parts_used": "Leaves and inner leaf gel",
+        "habitat": "Tropical and subtropical regions",
+        "precautions": "Oral aloe latex can cause serious adverse effects.",
+        "toxicity": "Aloe latex may be harmful when ingested.",
+        "reference_url": "https://www.nccih.nih.gov/health/aloe-vera"
+    },
+    {
+        "class_name": "Ashwagandha",
+        "common_name": "Ashwagandha",
+        "scientific_name": "Withania somnifera",
+        "family": "Solanaceae",
+        "description": "A small shrub with green leaves and orange-red berries.",
+        "medicinal_uses": "Some preparations have been studied for stress and sleep.",
+        "traditional_uses": "Traditionally used in Ayurvedic medicine.",
+        "plant_parts_used": "Roots and leaves",
+        "habitat": "Dry and subtropical regions",
+        "precautions": "Avoid during pregnancy. May interact with medications.",
+        "toxicity": "Rare cases of liver injury have been reported.",
+        "reference_url": "https://www.nccih.nih.gov/health/ashwagandha"
+    },
+    {
+        "class_name": "Tulasi",
+        "common_name": "Holy Basil",
+        "scientific_name": "Ocimum tenuiflorum",
+        "family": "Lamiaceae",
+        "description": "An aromatic herb widely cultivated in India.",
+        "medicinal_uses": "Clinical evidence is limited for many claimed health benefits.",
+        "traditional_uses": "Traditionally used in Ayurvedic preparations.",
+        "plant_parts_used": "Leaves and aerial parts",
+        "habitat": "Tropical and subtropical regions",
+        "precautions": "Medicinal use should be discussed with a qualified healthcare professional.",
+        "toxicity": "Safety depends on preparation, quantity and individual health conditions.",
+        "reference_url": null
+    }
+]
